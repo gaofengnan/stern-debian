@@ -2,6 +2,8 @@
 
 # stern
 
+> Fork of [dariogriffo/stern-debian](https://github.com/dariogriffo/stern-debian) (MIT); the original packaging is by Dario Griffo. Served at [deb.gaofn.xyz](https://deb.gaofn.xyz) for Debian 12 (bookworm) and 13 (trixie).
+
 **Multi pod and container log tailing for Kubernetes.**
 
 ![GitHub Release](https://img.shields.io/github/v/release/stern/stern?display_name=tag)

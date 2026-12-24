@@ -1,10 +1,10 @@
 Source: stern
 Section: admin
 Priority: optional
-Maintainer: Dario Griffo <dariogriffo@gmail.com>
+Maintainer: Fengnan Gao <gao.fengnan@gmail.com>
 Homepage: https://github.com/stern/stern
 Package: stern
-Version: stern_VERSION-BUILD_VERSION~griffo
+Version: stern_VERSION-BUILD_VERSION~gaofn
 Architecture: SUPPORTED_ARCHITECTURES
 Description: tail logs from multiple Kubernetes pods and containers
  stern tails the logs of every pod and container that matches a query and
