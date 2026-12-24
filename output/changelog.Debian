@@ -1,0 +1,15 @@
+stern (FULL_VERSION) stable; urgency=low
+
+  ## v1.35.0 (2026-10-22)
+
+  - New --pager flag pipes the output into a pager (only when stdout is a
+    terminal); colours are kept without --color=always.
+  - Pods created by the same workload (e.g. replicas of a Deployment) get
+    distinct colours while unused colours remain.
+  - extractJSONParts and tryExtractJSONParts accept dot-notation keys for
+    nested fields.
+  - The extjson and ppextjson outputs include the timestamp with
+    --timestamps and the namespace when tailing several namespaces.
+
+  The complete upstream changelog lives at
+  https://github.com/stern/stern/releases

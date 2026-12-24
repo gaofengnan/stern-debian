@@ -1,0 +1,21 @@
+# .deb Packages
+*.deb
+
+# Source packages
+*.dsc
+*.orig.tar.gz
+*.debian.tar.xz
+
+# Downloaded / extracted upstream release artifacts
+stern_*_linux_*/
+stern_*_linux_*.tar.gz
+stern_*_linux_*.sha256
+stern-[0-9]*/
+/completions/
+/usr/
+/DEBIAN/
+/t/
+.stern_release_name
+
+.idea/*
+.DS_Store

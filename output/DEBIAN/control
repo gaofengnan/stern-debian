@@ -1,0 +1,21 @@
+Source: stern
+Section: admin
+Priority: optional
+Maintainer: Dario Griffo <dariogriffo@gmail.com>
+Homepage: https://github.com/stern/stern
+Package: stern
+Version: stern_VERSION-BUILD_VERSION~griffo
+Architecture: SUPPORTED_ARCHITECTURES
+Description: tail logs from multiple Kubernetes pods and containers
+ stern tails the logs of every pod and container that matches a query and
+ prints them interleaved, each pod and container in its own colour. The
+ query is a regular expression on the pod name or a resource such as
+ deployment/<name>, so there is no need to know the exact pod ids. Pods that
+ appear while it runs are picked up automatically and deleted ones drop out.
+ .
+ It filters by namespace (or all namespaces), label and field selectors,
+ node, container name and state, includes, excludes or highlights lines by
+ regular expression, and formats output with Go templates or as JSON.
+ stern talks to the Kubernetes API directly using your kubeconfig, so
+ kubectl does not have to be installed. Bash, zsh and fish completions are
+ included.
